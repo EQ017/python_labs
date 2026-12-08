@@ -1,7 +1,7 @@
-
 import argparse
 import sys
 import json
+import csv
 
 from src.lab08.models import make_student, format_student
 
@@ -122,14 +122,8 @@ def main():
     except KeyError as e:
         fail(e.args[0])
 
-    except (ValueError, OSError, csv_error()) as e:
+    except (ValueError, OSError, csv.Error()) as e:
         fail(e)
-
-
-def csv_error():
-    import csv
-    return csv.Error
-
 
 if __name__ == "__main__":
     main()
