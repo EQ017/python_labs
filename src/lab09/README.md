@@ -84,7 +84,7 @@ fio,birthdate,group,gpa
 ## Добавление студента
 
 ```
-python -m src.lab09.cli_students add --fio "Корнеев Марк Ильич" --birthdate 2007-05-21 --group "БИВТ-26-6-1" --gpa 4.65
+python -m src.lab09.cli_students add --fio "Козлов Артём Олегович" --birthdate 2007-05-21 --group "БИВТ-26-6-1" --gpa 4.65
 ```
 
 Результат:
