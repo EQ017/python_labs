@@ -32,7 +32,7 @@ def print_students(students):
         print(format_student(student))
 
 
-def main():
+def main(argv=None):
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument("--db", default=argparse.SUPPRESS)
 
@@ -67,7 +67,7 @@ def main():
 
     sub.add_parser("stats", parents=[common])
 
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
 
     try:
         ensure_storage(args.db)
